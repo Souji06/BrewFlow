@@ -1,0 +1,186 @@
+{
+  "info": {
+    "name": "BrewFlow",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base",
+      "value": "http://localhost:3000/api"
+    }
+  ],
+  "item": [
+    {
+      "name": "GET categories",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/categories"
+      }
+    },
+    {
+      "name": "GET categories/1",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/categories/1"
+      }
+    },
+    {
+      "name": "POST categories",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/categories",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"Desserts\"}"
+        }
+      }
+    },
+    {
+      "name": "PUT categories/1",
+      "request": {
+        "method": "PUT",
+        "url": "{{base}}/categories/1",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"Desserts\"}"
+        }
+      }
+    },
+    {
+      "name": "DELETE categories/1",
+      "request": {
+        "method": "DELETE",
+        "url": "{{base}}/categories/1"
+      }
+    },
+    {
+      "name": "GET products",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/products"
+      }
+    },
+    {
+      "name": "GET products/1",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/products/1"
+      }
+    },
+    {
+      "name": "POST products",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/products",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"category_id\": 1, \"name\": \"Mocha\", \"price\": 3, \"description\": \"Chocolate coffee\"}"
+        }
+      }
+    },
+    {
+      "name": "PUT products/1",
+      "request": {
+        "method": "PUT",
+        "url": "{{base}}/products/1",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"category_id\": 1, \"name\": \"Mocha\", \"price\": 3, \"description\": \"Chocolate coffee\"}"
+        }
+      }
+    },
+    {
+      "name": "DELETE products/1",
+      "request": {
+        "method": "DELETE",
+        "url": "{{base}}/products/1"
+      }
+    },
+    {
+      "name": "GET orders",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/orders"
+      }
+    },
+    {
+      "name": "GET orders/1",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/orders/1"
+      }
+    },
+    {
+      "name": "POST orders",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/orders",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"product_id\": 1, \"quantity\": 2, \"status\": \"Pending\"}"
+        }
+      }
+    },
+    {
+      "name": "PUT orders/1",
+      "request": {
+        "method": "PUT",
+        "url": "{{base}}/orders/1",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"status\": \"Completed\"}"
+        }
+      }
+    },
+    {
+      "name": "DELETE orders/1",
+      "request": {
+        "method": "DELETE",
+        "url": "{{base}}/orders/1"
+      }
+    },
+    {
+      "name": "Dashboard",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/dashboard"
+      }
+    }
+  ]
+}
